@@ -7,3 +7,4 @@ print(f"Multiplication of those two numbers are: {a*b}")
 print(f"Division of those two numbers are: {(a/b)}")
 
 print("Thank you..")
+print('welcome..')
